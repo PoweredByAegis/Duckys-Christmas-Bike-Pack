@@ -1,6 +1,8 @@
 # Ducky's Christmas Bike Pack
 
-15 free bikes, motorcycles and scooters for Roblox, made in detail and sized for an R15 rider. No real brand names or logos anywhere. Fan-made and free, not affiliated with any maker.
+15 free bikes, motorcycles and scooters for Roblox, made in detail and sized for an R15 rider. Fan-made and free, not affiliated with any maker.
+
+**3 versions:** no logos (detailed), light (low triangles, for games) and [real logos](#with-real-logos).
 
 Merry Christmas!
 
@@ -10,7 +12,7 @@ Merry Christmas!
 
 <img src="use_clip.gif" width="420">
 
-## The models
+## No logos and light
 Click a file, then **Download raw file**.
 
 | Model | Download | Triangles, detailed | Triangles, light |
@@ -31,7 +33,26 @@ Click a file, then **Download raw file**.
 | Commuter Scooter | [Download](Bikes/Ducky_CommuterScooter.zip) | - | 29,741 |
 | Luxury Scooter | [Download](Bikes/Ducky_LuxuryScooter.zip) | - | 17,896 |
 
-Models with only one number come in one version. Every zip has FBX, GLB and Blender files, textures, pictures and a short clip.
+Models with only one number come in one version. Every zip has FBX, GLB and Blender files, textures and pictures.
+
+## With real logos
+<img src="preview_logos.jpg" width="620">
+
+| Model | Download |
+|---|---|
+| Kawasaki ZX-10R | [Detailed](Bikes_With_Logos/Ducky_ZX10R_RealLogos_Detailed.zip) · [Light](Bikes_With_Logos/Ducky_ZX10R_RealLogos_Light.zip) |
+| Yamaha R1 | [Detailed](Bikes_With_Logos/Ducky_YamahaR1_RealLogos_Detailed.zip) · [Light](Bikes_With_Logos/Ducky_YamahaR1_RealLogos_Light.zip) |
+| Ducati Panigale V4 | [Detailed](Bikes_With_Logos/Ducky_PanigaleV4_RealLogos_Detailed.zip) · [Light](Bikes_With_Logos/Ducky_PanigaleV4_RealLogos_Light.zip) |
+| BMW S1000RR | [Detailed](Bikes_With_Logos/Ducky_S1000RR_RealLogos_Detailed.zip) · [Light](Bikes_With_Logos/Ducky_S1000RR_RealLogos_Light.zip) |
+| Kawasaki ZX-4RR | [Detailed](Bikes_With_Logos/Ducky_ZX4RR_RealLogos_Detailed.zip) · [Light](Bikes_With_Logos/Ducky_ZX4RR_RealLogos_Light.zip) |
+| Harley Fat Boy | [Detailed](Bikes_With_Logos/Ducky_FatBoy_RealLogos_Detailed.zip) · [Light](Bikes_With_Logos/Ducky_FatBoy_RealLogos_Light.zip) |
+| Honda Grom | [Detailed](Bikes_With_Logos/Ducky_Grom_RealLogos_Detailed.zip) · [Light](Bikes_With_Logos/Ducky_Grom_RealLogos_Light.zip) |
+| Sur-Ron | [Detailed](Bikes_With_Logos/Ducky_SurRon_RealLogos_Detailed.zip) · [Light](Bikes_With_Logos/Ducky_SurRon_RealLogos_Light.zip) |
+| Kawasaki KX450 | [Download](Bikes_With_Logos/Ducky_KX450_RealLogos.zip) |
+| Dualtron Victor | [Download](Bikes_With_Logos/Ducky_DualtronVictor_RealLogos.zip) |
+| Ninebot Max G2 | [Download](Bikes_With_Logos/Ducky_NinebotMaxG2_RealLogos.zip) |
+
+The snowmobile, BMX, hover bike and luxury scooter are our own designs, so they have no logo version.
 
 ## Importing into Roblox Studio
 1. File > Import 3D, pick the FBX, set Scale Unit to Studs.
